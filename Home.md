@@ -31,14 +31,14 @@ Essentially, the Risk Management Framework is a guideline that is used by compan
 
 ### Steps:
 
-Step 1: **Prepare** — Establish context/priorities
-Step 2: **Categorize** — Categorize systems by their intended use
-Step 3: **Select** — Choose the security controls to deploy
-Step 4: **Implement** — Put these security controls in practice
-Step 5: **Assess** — Determine if the controls that were implemented are actually working and implemented properly. See if they are producing the desired result
-Step 6: **Authorize** — Determine risk and decide if you will live with some of that risk, and see if it is acceptable or not.
-Step 7: **Monitor** — Continuously monitor these controls to ensure that there is minimal risk.
+* Step 1: **Prepare** — Establish context/priorities
+* Step 2: **Categorize** — Categorize systems by their intended use
+* Step 3: **Select** — Choose the security controls to deploy
+* Step 4: **Implement** — Put these security controls in practice
+* Step 5: **Assess** — Determine if the controls that were implemented are actually working and implemented properly. See if they are producing the desired result
+* Step 6: **Authorize** — Determine risk and decide if you will live with some of that risk, and see if it is acceptable or not.
+* Step 7: **Monitor** — Continuously monitor these controls to ensure that there is minimal risk.
 
 ### Strategies:
-**Qualitative** — This is scenario based, so it has more detail/context
-**Quantitative** — Assigning values to all assets in a network
+* **Qualitative** — This is scenario based, so it has more detail/context
+* **Quantitative** — Assigning values to all assets in a network
